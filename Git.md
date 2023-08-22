@@ -29,7 +29,9 @@ Branch in Git is used to keep your changes until they are ready. You can do your
 | Command | Description |
 | ------- | ----------- |
 | `git config --global user.name "[username]"` | set a name that is identifiable for credit when review version history |
-| `git config --global user.email "[email-id]"` | Create a local copy of a remote repository |
+| `git config --global user.email "[email-id]"` | to add email into your local config |
+| `git config --global user.password "[password]"` | to add password into your local config |
+| `git config --list --show-origin` | To check the git config|
 | `git config --global color.ui auto` | set automatic command line coloring for Git for easy reviewing |
 
 ### Getting & Creating Projects
