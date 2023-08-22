@@ -24,6 +24,14 @@ stage them and commit.
 Branch in Git is used to keep your changes until they are ready. You can do your work on a branch while the main branch (master) remains stable. After you are done with your work, you can merge it with the main office.
 
 ## Commands
+### Setup
+
+| Command | Description |
+| ------- | ----------- |
+| `git config --global user.name "[username]"` | set a name that is identifiable for credit when review version history |
+| `git config --global user.email "[email-id]"` | Create a local copy of a remote repository |
+| `git config --global color.ui auto` | set automatic command line coloring for Git for easy reviewing |
+
 ### Getting & Creating Projects
 
 | Command | Description |
@@ -38,7 +46,8 @@ Branch in Git is used to keep your changes until they are ready. You can do your
 | `git status` | Check status |
 | `git add [file-name.txt]` | Add a file to the staging area |
 | `git add -A` | Add all new and changed files to the staging area |
-| `git commit -m "[commit message]"` | Commit changes |
+| `git reset [file-name]` | unstage a file while retaining the changes in working directory |
+| `git commit -m "[commit message]"` | commit your staged content as a new commit snapshot |
 | `git rm -r [file-name.txt]` | Remove a file (or folder) |
 
 ### Branching & Merging
@@ -81,6 +90,24 @@ Branch in Git is used to keep your changes until they are ready. You can do your
 | `git log` | View changes |
 | `git log --summary` | View changes (detailed) |
 | `git log --oneline` | View changes (briefly) |
+| `git log [source branch] [target branch]` | show the commits on target branch that are not on source branch |
+| `git log --follow [file-name]` | show the commits that changed file, even across renames |
+| `git diff` | diff of what is changed but not staged |
+| `git diff --staged` | diff of what is staged but not yet commited |
 | `git diff [source branch] [target branch]` | Preview changes before merging |
 
+### Temporary commits
 
+| Command | Description |
+| ------- | ----------- |
+| `git stash` | Save modified and staged changes |
+| `git stash list` | list stack-order of stashed file changes |
+| `git stash pop` | write working from top of stash stack |
+| `git stash drop` | discard the changes from top of stash stack |
+
+### Rewrite History
+
+| Command | Description |
+| ------- | ----------- |
+| `git rebase [branch]` | apply any commits of current branch ahead of specified one |
+| `git reset --hard [commit]` | clear staging area, rewrite working tree from specified commit |
