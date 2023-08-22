@@ -67,8 +67,6 @@ Branch in Git is used to keep your changes until they are ready. You can do your
 | `git checkout -- [file-name.txt]` | Discard changes to a file |
 | `git merge [branch name]` | Merge a branch into the active branch |
 | `git merge [source branch] [target branch]` | Merge a branch into a target branch |
-| `git stash` | Stash changes in a dirty working directory |
-| `git stash clear` | Remove all stashed entries |
 
 ### Sharing & Updating Projects
 
@@ -104,6 +102,7 @@ Branch in Git is used to keep your changes until they are ready. You can do your
 | `git stash list` | list stack-order of stashed file changes |
 | `git stash pop` | write working from top of stash stack |
 | `git stash drop` | discard the changes from top of stash stack |
+| `git stash clear` | Remove all stashed entries |
 
 ### Rewrite History
 
